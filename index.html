@@ -125,7 +125,7 @@ nav.solid{background:rgba(11,13,20,.82);-webkit-backdrop-filter:blur(14px);backd
 </main>
 <footer><span>© 2026 brian vantelli</span><span>#brianvantelli #silenceends #aftersilence</span></footer>
 <script>
-(function(){const R=Date.UTC(2027,0,1,18,0,0) /* 01.01.2027 20:00 kyiv (utc+2) */,p=n=>String(n).padStart(2,"0");
+(function(){const R=Date.UTC(2027,0,1,20,0,0) /* 01.01.2027 20:00 kyiv (utc+2) */,p=n=>String(n).padStart(2,"0");
 function t(){const l=R-Date.now();if(l<=0){document.querySelectorAll(".soon").forEach(e=>e.style.display="none");document.querySelectorAll(".out").forEach(e=>e.style.display="block");return}
 const s=Math.floor(l/1000),v={d:Math.floor(s/86400),h:Math.floor(s%86400/3600),m:Math.floor(s%3600/60),s:s%60};
 for(const k in v)document.querySelectorAll("[data-c="+k+"]").forEach(e=>e.textContent=p(v[k]));setTimeout(t,1000)}t()})();
